@@ -1,0 +1,2 @@
+.flatpickr-calendar { display: none !important; visibility: hidden !important; height: 0px !important; overflow: hidden !important; }
+.flatpickr-calendar.open, .flatpickr-calendar.active { display: block !important; visibility: visible !important; height: auto !important; overflow: visible !important; }

@@ -1,0 +1,67 @@
+
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import "./stylesheets/inline-style-0.css"
+import "./stylesheets/inline-style-1.css"
+import "./stylesheets/inline-style-2.css"
+import "./stylesheets/stylesheet_47.css"
+import "./stylesheets/inline-style-4.css"
+import "./stylesheets/stylesheet_46.css"
+import "./stylesheets/stylesheet_45.css"
+import "./stylesheets/stylesheet_44.css"
+import "./stylesheets/stylesheet_43.css"
+import "./stylesheets/stylesheet_42.css"
+import "./stylesheets/stylesheet_41.css"
+import "./stylesheets/stylesheet_40.css"
+import "./stylesheets/stylesheet_39.css"
+import "./stylesheets/stylesheet_38.css"
+import "./stylesheets/stylesheet_37.css"
+import "./stylesheets/stylesheet_36.css"
+import "./stylesheets/stylesheet_35.css"
+import "./stylesheets/stylesheet_34.css"
+import "./stylesheets/stylesheet_33.css"
+import "./stylesheets/stylesheet_32.css"
+import "./stylesheets/stylesheet_31.css"
+import "./stylesheets/stylesheet_30.css"
+import "./stylesheets/stylesheet_29.css"
+import "./stylesheets/stylesheet_28.css"
+import "./stylesheets/stylesheet_27.css"
+import "./stylesheets/stylesheet_26.css"
+import "./stylesheets/stylesheet_25.css"
+import "./stylesheets/stylesheet_24.css"
+import "./stylesheets/stylesheet_23.css"
+import "./stylesheets/stylesheet_22.css"
+import "./stylesheets/stylesheet_21.css"
+import "./stylesheets/stylesheet_20.css"
+import "./stylesheets/stylesheet_19.css"
+import "./stylesheets/stylesheet_18.css"
+import "./stylesheets/stylesheet_17.css"
+import "./stylesheets/stylesheet_16.css"
+import "./stylesheets/stylesheet_15.css"
+import "./stylesheets/stylesheet_14.css"
+import "./stylesheets/stylesheet_13.css"
+import "./stylesheets/stylesheet_12.css"
+import "./stylesheets/stylesheet_11.css"
+import "./stylesheets/stylesheet_10.css"
+import "./stylesheets/stylesheet_9.css"
+import "./stylesheets/stylesheet_8.css"
+import "./stylesheets/stylesheet_7.css"
+import "./stylesheets/stylesheet_6.css"
+import "./stylesheets/stylesheet_5.css"
+import "./stylesheets/stylesheet_4.css"
+import "./stylesheets/stylesheet_3.css"
+import "./stylesheets/stylesheet_2.css"
+import "./stylesheets/stylesheet_1.css"
+import "./stylesheets/stylesheet_0.css"
+import "./stylesheets/inline-style-53.css"
+import "./stylesheets/inline-style-54.css"
+import "./stylesheets/inline-style-55.css"
+import './global.css'
+import App from './App.tsx'
+
+createRoot(document.querySelector('html')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+)
+   

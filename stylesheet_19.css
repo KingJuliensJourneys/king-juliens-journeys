@@ -1,0 +1,13 @@
+.elementor-widget-icon-box .elementor-icon-box-wrapper { display: flex; flex-direction: column; }
+.elementor-widget-icon-box .elementor-icon-box-content { flex-grow: 1; width: 100%; }
+.elementor-widget-icon-box .elementor-icon-box-description { margin: 0px; }
+@media (min-width:-1) {
+}
+@media (max-width:-1) {
+}
+@media (max-width: 1024px) {
+}
+@media (max-width:-1) {
+}
+@media (max-width: 767px) {
+}

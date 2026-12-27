@@ -1,0 +1,11 @@
+:root { --font-rubik: "Rubik",sans-serif; --font-jost: "Jost",sans-serif; --font-satisfy: "Satisfy",sans-serif; --font-sansita: "Sansita",sans-serif; --white-color-color: #fff; --black-color: #000; --title-color: #100C08; --text-color: #787878; --primary-color1: #63AB45; --primary-color1-opc: 99,171,69; --primary-color2: #FBB03B; --primary-color2-opc: 251,176,59; }
+@media only screen and (max-width: 575px) {
+}
+@media only screen and (min-width: 576px) and (max-width: 767px) {
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+}
+@media only screen and (min-width: 1200px) {
+}
