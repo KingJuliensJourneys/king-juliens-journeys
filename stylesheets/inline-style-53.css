@@ -1,0 +1,11 @@
+html, body { overflow-x: hidden; }
+img.attachment-large.size-large.wp-image-9126 { padding: 6px 0px 25px; width: 70%; height: auto; }
+@media (max-width: 350px) {
+}
+.elementor-location-header { top: 0px; left: 0px; width: 100%; z-index: 9999; background: rgb(255, 255, 255); position: fixed !important; }
+@media (max-width: 577px) {
+  .page-wrapper { margin-top: 130px; }
+  div#main-header-area { padding: 0px; --min-height: 96px !important; height: 96px !important; }
+}
+@media (max-width: 350px) {
+}

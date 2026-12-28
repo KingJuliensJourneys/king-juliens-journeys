@@ -1,0 +1,2 @@
+:root { --font-rubik: "Rubik",sans-serif; --font-jost: "Jost",sans-serif; --font-satisfy: "Satisfy",sans-serif; --font-sansita: "Sansita",sans-serif; --white-color: #fff; --black-color: #000; --title-color: #100C08; --text-color: #787878; --primary-color1: #63AB45; --primary-color1-opc: 99,171,69; --primary-color2: #FBB03B; --primary-color2-opc: 251,176,59; }
+.page-content-wrapper::after, .page-wrapper .inner-post::after, .entry-content::after, .entry-summary::after, .blog-details-section::after { clear: both; content: ""; display: block; }

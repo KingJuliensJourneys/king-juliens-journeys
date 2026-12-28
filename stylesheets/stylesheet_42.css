@@ -1,0 +1,11 @@
+@-webkit-keyframes fa-spin { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(1turn); }
+}
+@keyframes fa-spin { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(1turn); }
+}
+@font-face { font-family: "Font Awesome 5 Brands"; font-style: normal; font-weight: 400; src: url("fonts/19aa3cf9-b163-4c40-adc3-68c3ffadaefd.woff2") format("woff2"); }
+@font-face { font-family: "Font Awesome 5 Free"; font-style: normal; font-weight: 400; src: url("fonts/13832aed-7ba2-4cc4-aef4-ace0203ad4e2.woff2") format("woff2"); }
+@font-face { font-family: "Font Awesome 5 Free"; font-style: normal; font-weight: 900; src: url("fonts/82533ac4-3e86-4771-824b-7ad028f4a49a.woff2") format("woff2"); }
