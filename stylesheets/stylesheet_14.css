@@ -1,0 +1,5 @@
+.swiper-pagination-bullets { color: rgb(255, 255, 255); cursor: default; }
+.swiper-slide { border-style: solid; border-width: 0px; overflow: hidden; transition-duration: 0.5s; transition-property: border, background, transform; will-change: transform; }
+.swiper-slide a { display: inline; }
+.elementor-widget-media-carousel .elementor-swiper-button-prev { right: unset; }
+.elementor-widget-media-carousel .elementor-swiper-button-next { left: unset; }

@@ -1,0 +1,12 @@
+.elementor-element { --swiper-theme-color: #000; --swiper-navigation-size: 44px; --swiper-pagination-bullet-size: 6px; --swiper-pagination-bullet-horizontal-gap: 6px; }
+.elementor-element .swiper .elementor-swiper-button { color: rgba(237, 237, 237, 0.9); cursor: pointer; display: inline-flex; position: absolute; transform: translateY(-50%); z-index: 1; }
+.elementor-element .swiper .elementor-swiper-button svg { fill: rgba(237, 237, 237, 0.9); height: 1em; width: 1em; }
+.elementor-element .swiper .elementor-swiper-button-prev { left: 10px; }
+.elementor-element .swiper .elementor-swiper-button-next { right: 10px; }
+.elementor-element .swiper .swiper-pagination-bullets.swiper-pagination-horizontal { bottom: 5px; }
+.elementor-element :where(.swiper-horizontal) ~ .swiper-pagination-bullets, .elementor-lightbox :where(.swiper-horizontal) ~ .swiper-pagination-bullets { bottom: 5px; left: 0px; width: 100%; }
+.elementor-element :where(.swiper-horizontal) ~ .swiper-pagination-bullets .swiper-pagination-bullet, .elementor-lightbox :where(.swiper-horizontal) ~ .swiper-pagination-bullets .swiper-pagination-bullet { margin: 0 var(--swiper-pagination-bullet-horizontal-gap,4px); }
+.elementor-element.elementor-pagination-position-outside .swiper { padding-bottom: 30px; }
+.elementor-element.elementor-pagination-position-outside .swiper .elementor-swiper-button { top: calc(50% - 15px); }
+.elementor-element .elementor-swiper { position: relative; }
+.elementor-element .elementor-main-swiper { position: static; }
